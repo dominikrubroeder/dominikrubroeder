@@ -5,5 +5,4 @@ UX Engineer @ mediawave
 * 🖥️  See more at [dominikrubroeder.dev](https://www.dominikrubroeder.dev)
 * ✉️  You can contact me at [dominik.rubroeder@icloud.com](mailto:dominik.rubroeder@icloud.com)
 * 🎓  Bachelor's Degree in Media Design
-* 🎯  Field of Study: Interaction Design
 * 🎯  Specialization: UX and Interaction Design
